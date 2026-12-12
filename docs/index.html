@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedguard vs Stock Sync for Shopify supplier CSV files</title>
+<meta name="description" content="Compare free CSV checks with scheduled Shopify inventory updates. See two prices for the same SKU, open the 12-row report and check your own file.">
+<link rel="canonical" href="https://feedguard.listingrail.com/compare/stock-sync/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Feedguard">
+<meta property="og:url" content="https://feedguard.listingrail.com/compare/stock-sync/">
+<meta property="og:title" content="Feedguard vs Stock Sync for Shopify supplier CSV files">
+<meta property="og:description" content="Compare free CSV checks with scheduled Shopify inventory updates. See two prices for the same SKU, open the 12-row report and check your own file.">
+<meta property="og:image" content="https://feedguard.listingrail.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://feedguard.listingrail.com/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="https://feedguard.listingrail.com/favicon.svg">
+<link rel="stylesheet" href="https://feedguard.listingrail.com/static/styles.css?v=7">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://feedguard.listingrail.com/compare/stock-sync/",
+  "name": "Feedguard vs Stock Sync for Shopify supplier CSV files",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can Feedguard replace Stock Sync?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Feedguard can check a file before you import it. It has no access to your Shopify store. If you need a schedule or automatic inventory updates, keep a sync app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which price should I use for CHR-02?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask the supplier which price is current. The CSV has no timestamp or currency column. Sorting by price or keeping the last row would pick a value without explaining why."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a blank stock cell mean zero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Feedguard counts blanks as a risk. In this file three rows say 0 and one is blank. Confirm whether the supplier means sold out or unchanged before mapping blank cells to zero."
+      }
+    }
+  ]
+}
+</script>
+<style>body{font-family:"Helvetica Neue",Arial,sans-serif}</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="https://feedguard.listingrail.com/">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="21" height="21" fill="#12161a"></rect>
+        <path d="M6 12.4l4.1 4.1L18 8.5" stroke="#f1f1ec" stroke-width="2.4" fill="none"></path>
+        <rect x="16.5" y="3.5" width="4.5" height="4.5" fill="#b0202b"></rect>
+      </svg>
+      Feedguard
+    </a>
+    <nav aria-label="Page">
+      <a href="https://feedguard.listingrail.com/">The checker</a>
+      <a href="https://feedguard.listingrail.com/mcp/">MCP server</a>
+      <a href="https://feedguard.listingrail.com/#questions">Questions</a>
+    </nav>
+    <a class="btn btn-small" href="https://feedguard.listingrail.com/#check">Check a file</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Feedguard vs <span style="white-space:nowrap">Stock Sync</span> for Shopify</h1>
+      <div class="work">
+        <div>
+          <p class="lede" style="margin-top:0">Your supplier sent two prices for the same chair. Use <strong>Feedguard</strong> to find the conflict before import. Use <strong>syncX Stock Sync</strong> to send confirmed prices and stock levels to Shopify on a schedule.</p>
+          <div class="mcp-cta">
+            <a class="btn" href="https://feedguard.listingrail.com/#sample-report">Open the sample report</a>
+            <a href="https://feedguard.listingrail.com/#check">Check your own file</a>
+          </div>
+        </div>
+        <figure class="sample" style="margin:0">
+          <table class="data">
+            <caption>Rows 4 and 5 of the <a href="https://feedguard.listingrail.com/static/sample-supplier.csv" download>12-row supplier CSV</a></caption>
+            <thead><tr><th>Row</th><th>SKU</th><th>Stock</th><th>Price</th></tr></thead>
+            <tbody>
+              <tr><td>4</td><td>CHR-02</td><td>4</td><td class="bad">189.00</td></tr>
+              <tr><td>5</td><td>CHR-02</td><td>4</td><td class="bad">179.00</td></tr>
+            </tbody>
+          </table>
+          <figcaption class="notes">Both rows say four oak chairs. The price differs by 10.00 per chair.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2>Which job do you need to do?</h2></div>
+      <table class="grid comparison">
+        <thead><tr><th scope="col">Feedguard</th><th scope="col">syncX Stock Sync</th></tr></thead>
+        <tbody>
+          <tr><td>Check one CSV, TSV or XLSX file without a login.</td><td>Connect a supplier feed to Shopify and update products.</td></tr>
+          <tr><td>Find repeated SKUs, blank stock and mixed price formats by row.</td><td>Match products by identifier and configure how to update duplicate SKUs.</td></tr>
+          <tr><td>Free for files up to 8 MB and 60,000 rows. No store writes.</td><td>Free for manual updates on one feed up to 2,000 products. Starter lists daily scheduling at US$7 per month, with extra feed fees.</td></tr>
+        </tbody>
+      </table>
+      <p class="notes" style="margin-top:1rem;font-size:.9rem;color:var(--ink-2)">Checked 12 December 2026 against the <a href="https://apps.shopify.com/stock-sync">Shopify App Store plan table</a> and <a href="https://help.stock-sync.com/en/article/why-are-my-skus-not-updating-even-though-they-exist-in-the-feed-16bvj9k/">Stock Sync’s SKU matching guide</a>.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap cols">
+      <div>
+        <div class="sec-head"><h2>Two repeats, one conflict</h2></div>
+        <p>In the sample report, rows 2 and 9 repeat the same lamp, LAM-40. Its price and quantity agree. Rows 4 and 5 repeat CHR-02 with different prices. A count of unique SKUs hides that distinction.</p>
+        <p style="margin-top:1rem">Keep the original row numbers, compare the price and quantity on each repeat, then ask the supplier about the chair. Check the corrected export again before you schedule it.</p>
+        <pre class="code"><code>import csv
+
+first = {}
+path = "sample-supplier.csv"
+with open(path, newline="",
+          encoding="utf-8-sig") as file:
+    rows = csv.DictReader(file)
+    for n, row in enumerate(rows, 2):
+        sku = row["Product code"].strip()
+        if not sku:
+            continue
+        pair = row["Stock"], row["Price"]
+        if sku in first:
+            i, previous = first[sku]
+            if pair != previous:
+                print(sku, i, n)
+        else:
+            first[sku] = n, pair
+
+# CHR-02 4 5</code></pre>
+        <p>This short Python check compares the text in each cell. It treats <code>49,90</code> and <code>49.90</code> as different spellings. Confirm the decimal convention before converting either to a number.</p>
+        <div class="mcp-cta"><a href="https://feedguard.listingrail.com/api/sample">Read the JSON report</a><a href="https://feedguard.listingrail.com/mcp/shopify-stock-sync/">Run the check over MCP</a></div>
+      </div>
+      <ul class="faq">
+        <li><h3>Can Feedguard replace Stock Sync?</h3><p>Feedguard can check a file before you import it. It has no access to your Shopify store. If you need a schedule or automatic inventory updates, keep a sync app.</p></li>
+        <li><h3>Which price should I use for CHR-02?</h3><p>Ask the supplier which price is current. The CSV has no timestamp or currency column. Sorting by price or keeping the last row would pick a value without explaining why.</p></li>
+        <li><h3>Does a blank stock cell mean zero?</h3><p>Feedguard counts blanks as a risk. In this file three rows say 0 and one is blank. Confirm whether the supplier means sold out or unchanged before mapping blank cells to zero.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand" style="font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.04em">Feedguard</div>
+      <p style="margin-top:.8rem;color:var(--ink-2);max-width:36ch">A free supplier file checker. The guard-first sync it is testing is in build.</p>
+    </div>
+    <div class="meta">
+      <p><a href="https://feedguard.listingrail.com/">Check a file</a> · <a href="https://feedguard.listingrail.com/mcp/">MCP server</a> · <a href="https://feedguard.listingrail.com/privacy">Privacy</a></p>
+      <p><a href="https://feedguard.listingrail.com/compare/stock-sync/">Original comparison</a> · <a href="https://github.com/benthepythondev00/feedguard-supplier-csv">Python source and CSV</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
